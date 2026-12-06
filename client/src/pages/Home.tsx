@@ -61,7 +61,7 @@ export default function Home() {
                 <div className="absolute inset-0 rounded-[2rem] bg-primary/20 blur-3xl scale-105" />
                 <div className="relative rounded-[2rem] overflow-hidden border-4 border-background shadow-2xl rotate-[-2deg]">
                   <img
-                    src="/WhatsApp Image 2026-04-11 at 6.05.53 PM.jpeg"
+                    src={`${import.meta.env.BASE_URL}WhatsApp Image 2026-04-11 at 6.05.53 PM.jpeg`}
                     alt="Aayushi Shah"
                     className="w-64 h-80 md:w-72 md:h-[28rem] object-cover"
                   />
@@ -130,7 +130,7 @@ export default function Home() {
                   Descriptive comment for Unsplash fallback
                 */}
                 <img
-                  src="/WhatsApp Image 2026-04-11 at 6.05.53 PM.jpeg"
+                  src={`${import.meta.env.BASE_URL}WhatsApp Image 2026-04-11 at 6.05.53 PM.jpeg`}
                   alt="Aayushi Shah"
                   className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
                 />
@@ -243,28 +243,28 @@ export default function Home() {
                 title: "Lenskart ",
                 category: "Eyewear",
                 desc: "This case study focuses on solving a deeper product problem: how to drive meaningful, non-transactional engagement between purchases and transform Lenskart from a commerce-led platform into a habit-forming eye-care ecosystem.",
-                image: "/lenskart.jpeg", // business meeting planning
+                image: `${import.meta.env.BASE_URL}lenskart.jpeg`, // business meeting planning
                 link: "https://www.notion.so/Capstone-Project-301c82a4ea908028ae3dd05e803051ef",
               },
               {
                 title: "Blinkit",
                 category: "Quick Commerce",
                 desc: "This case study explores Blinkit’s opportunity to enter the premium HNI segment by introducing curated international food brands sourced from markets like Japan, the US, the UK, and Europe.",
-                image: "/blinkit.png", // business meeting planning
+                image: `${import.meta.env.BASE_URL}blinkit.png`, // business meeting planning
                 link: "https://open-icon-aad.notion.site/Blinkit-s-Expansion-to-the-HNI-Segment-2a8c82a4ea90804094cdefa28506b902",
               },
               {
                 title: "Zomato",
                 category: "Quick Commerce",
                 desc: "This case study focuses on optimizing the end-to-end food delivery journey—from restaurant discovery to order fulfillment—with the goal of improving user engagement and retention.",
-                image: "/Zomato_logo.png", // business meeting planning
+                image: `${import.meta.env.BASE_URL}Zomato_logo.png`, // business meeting planning
                 link: "https://open-icon-aad.notion.site/Analytics-and-Metrics-Zomato-2cac82a4ea9080878924fe2a5eba5b9c",
               },
               {
                 title: "Uber",
                 category: "Ride-Hailing / Mobility Services",
                 desc: "This case study explores why a seemingly high-value feature struggles to gain traction. Using a first-principles approach, I break down the problem beyond surface-level assumptions to understand underlying user needs, behavioral barriers, and marketplace dynamics.",
-                image: "/uber.webp", // data dashboard screen
+                image: `${import.meta.env.BASE_URL}uber.webp`, // data dashboard screen
                 link: "https://open-icon-aad.notion.site/Uber-Application-2a8c82a4ea908042b228d38943ee18ee",
               },
 
@@ -272,14 +272,14 @@ export default function Home() {
                 title: "Personalized Learning System",
                 category: "EdTech",
                 desc: "In this case study, I design a personalized learning recommendation system that aligns course discovery with individual user goals, skill levels, and interests—while balancing the needs of learners, instructors, and platform admins.",
-                image: "/learn.jpg", // business meeting planning
+                image: `${import.meta.env.BASE_URL}learn.jpg`, // business meeting planning
                 link: "https://www.notion.so/Personalized-Learning-Recommendation-System-2d6c82a4ea90800e9d73e21cddd575ee",
               },
               {
                 title: "X",
                 category: "Social Media",
                 desc: "In this case study, I identify growth opportunities by deeply analyzing the AARRR funnel (Acquisition, Activation, Retention, Revenue, Referral). The goal is to understand how users move through the platform, where they drop off, and what prevents them from becoming highly engaged, retained users.",
-                image: "/x.jpeg", // business meeting planning
+                image: `${import.meta.env.BASE_URL}x.jpeg`, // business meeting planning
                 link: "https://www.notion.so/Twitter-2e3c82a4ea9080c0a32df94f13272333",
               },
             ].map((project, index) => (
